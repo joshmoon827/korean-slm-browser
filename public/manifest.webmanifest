@@ -1,0 +1,18 @@
+{
+  "name": "한국어 AI 비서",
+  "short_name": "K-SLM",
+  "description": "브라우저에서 직접 실행되는 한국어 AI 채팅",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0a",
+  "theme_color": "#ff9933",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
